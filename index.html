@@ -3,154 +3,141 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="style.css">
-<meta name="description" content="A film encyclopedia with movie facts, directors and actors.">
+<meta name="description" content="A film encyclopedia with movie facts, directors and genres.">
 <title>Cinematic Encyclopedia</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-
 <header>
-  <h1>Cinematic Encyclopedia</h1>
   <nav aria-label="Main navigation">
     <p>
-      <a href="index.html">Home</a> 
-      <a href="movies.html">Movies</a> 
-      <a href="directors.html">Directors</a> 
-
-      <a href="genres.html">Genres</a> 
-
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="directors.html">Directors</a>
+      <a href="genres.html">Genres</a>
       <a href="about.html">About</a>
     </p>
   </nav>
   <hr>
- <img src="images/banner.jpg" alt="Cinematic Encyclopedia banner" width="1000">
-  
 </header>
 
 <main>
-  <section>
+  <img class="banner" src="images/banner.jpg" alt="Cinematic Encyclopedia banner" width="1600" height="400">
+  <h1>Cinematic Encyclopedia</h1>
+
+  <section id="browse">
     <h2>Browse</h2>
+    <div class="cards">
 
-    <table>
-      <tbody>
+      <article class="card">
+        <a href="movies/oppenheimer.html"><img src="images/posters/oppenheimer.jpg" alt="Oppenheimer poster"></a>
+        <h3><a href="movies/oppenheimer.html">Oppenheimer</a></h3>
+        <p>The story of J. Robert Oppenheimer, the physicist who led the Los Alamos Laboratory during the Manhattan Project.</p>
+        <ul>
+          <li>Director: Christopher Nolan</li>
+          <li>Runtime: 180 minutes</li>
+          <li>Release date: July 21, 2023</li>
+          <li>Release year: 2023</li>
+        </ul>
+      </article>
 
-        <tr>
-          <td>
-            <a href="movies/oppenheimer.html">
-              <img src="images/posters/oppenheimer.jpg" alt="Oppenheimer poster" width="150" height="225">
-            </a>
-          </td>
-          <td>
-            <h3><a href="movies/oppenheimer.html">Oppenheimer</a></h3>
-            <p>The story of J. Robert Oppenheimer, the physicist who led the Los Alamos Laboratory during the Manhattan Project.</p>
-            <ul>
-              <li>Director: Christopher Nolan</li>
-              <li>Runtime: 180 minutes</li>
-              <li>Release date: July 21, 2023</li>
-              <li>Release year: 2023</li>
-            </ul>
-          </td>
-        </tr>
+      <article class="card">
+        <a href="movies/dune.html"><img src="images/posters/dune.jpg" alt="Dune poster"></a>
+        <h3><a href="movies/dune.html">Dune</a></h3>
+        <p>Paul Atreides travels with his family to the desert planet Arrakis, where political rivalries and an ancient native culture collide.</p>
+        <ul>
+          <li>Director: Denis Villeneuve</li>
+          <li>Runtime: 155 minutes</li>
+          <li>Release date: October 22, 2021</li>
+          <li>Release year: 2021</li>
+        </ul>
+      </article>
 
-        <tr>
-          <td>
-            <a href="movies/dune.html">
-              <img src="images/posters/dune.jpg" alt="Dune poster" width="150" height="225">
-            </a>
-          </td>
-          <td>
-            <h3><a href="movies/dune.html">Dune</a></h3>
-            <p>Paul Atreides travels with his family to the desert planet Arrakis, where political rivalries and an ancient native culture collide.</p>
-            <ul>
-              <li>Director: Denis Villeneuve</li>
-              <li>Runtime: 155 minutes</li>
-              <li>Release date: October 22, 2021</li>
-              <li>Release year: 2021</li>
-            </ul>
-          </td>
-        </tr>
+      <article class="card">
+        <a href="movies/pulp-fiction.html"><img src="images/posters/pulpfiction.jpg" alt="Pulp Fiction poster"></a>
+        <h3><a href="movies/pulp-fiction.html">Pulp Fiction</a></h3>
+        <p>The lives of two hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in Los Angeles.</p>
+        <ul>
+          <li>Director: Quentin Tarantino</li>
+          <li>Runtime: 154 minutes</li>
+          <li>Release date: October 14, 1994</li>
+          <li>Release year: 1994</li>
+        </ul>
+      </article>
 
-        <tr>
-          <td>
-            <a href="movies/pulp-fiction.html">
-              <img src="images/posters/pulpfiction.jpg" alt="Pulp Fiction poster" width="150" height="225">
-            </a>
-          </td>
-          <td>
-            <h3><a href="movies/pulp-fiction.html">Pulp Fiction</a></h3>
-            <p>The lives of two hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in Los Angeles.</p>
-            <ul>
-              <li>Director: Quentin Tarantino</li>
-              <li>Runtime: 154 minutes</li>
-              <li>Release date: October 14, 1994</li>
-              <li>Release year: 1994</li>
-            </ul>
-          </td>
-        </tr>
+      <article class="card">
+        <a href="movies/shawshank-redemption.html"><img src="images/posters/shawshank-redemption.jpg" alt="The Shawshank Redemption poster"></a>
+        <h3><a href="movies/shawshank-redemption.html">The Shawshank Redemption</a></h3>
+        <p>A banker convicted of murder forms an enduring friendship with a fellow inmate and holds on to hope.</p>
+        <ul>
+          <li>Director: Frank Darabont</li>
+          <li>Runtime: 142 minutes</li>
+          <li>Release date: September 23, 1994</li>
+          <li>Release year: 1994</li>
+        </ul>
+      </article>
 
-        <tr>
-          <td>
-            <a href="movies/shawshank-redemption.html">
-              <img src="images/posters/shawshank-redemption.jpg" alt="The Shawshank Redemption poster" width="150" height="225">
-            </a>
-          </td>
-          <td>
-            <h3><a href="movies/shawshank-redemption.html">The Shawshank Redemption</a></h3>
-            <p>A banker convicted of murder forms an enduring friendship with a fellow inmate and holds on to hope.</p>
-            <ul>
-              <li>Director: Frank Darabont</li>
-              <li>Runtime: 142 minutes</li>
-              <li>Release date: September 23, 1994</li>
-              <li>Release year: 1994</li>
-            </ul>
-          </td>
-        </tr>
+      <article class="card">
+        <a href="movies/dark-knight.html"><img src="images/posters/dark-knight.jpg" alt="The Dark Knight poster"></a>
+        <h3><a href="movies/dark-knight.html">The Dark Knight</a></h3>
+        <p>Batman, Lieutenant Gordon and district attorney Harvey Dent take on Gotham's crime networks, until the Joker arrives.</p>
+        <ul>
+          <li>Director: Christopher Nolan</li>
+          <li>Runtime: 152 minutes</li>
+          <li>Release date: July 18, 2008</li>
+          <li>Release year: 2008</li>
+        </ul>
+      </article>
 
-      </tbody>
-    </table>
+      <article class="card">
+        <a href="movies/interstellar.html"><img src="images/posters/interstellar.jpg" alt="Interstellar poster"></a>
+        <h3><a href="movies/interstellar.html">Interstellar</a></h3>
+        <p>As Earth's ability to sustain its population declines, a team of explorers travels through a wormhole in search of a new home for humanity.</p>
+        <ul>
+          <li>Director: Christopher Nolan</li>
+          <li>Runtime: 169 minutes</li>
+          <li>Release date: November 7, 2014</li>
+          <li>Release year: 2014</li>
+        </ul>
+      </article>
+
+    </div>
   </section>
+
   <section id="watchlist">
-  <h2>Make your watch list</h2>
-  <form action="index.html#watchlist" method="get">
-    <fieldset>
-      <legend>Select the movies you want to watch</legend>
-      <p><label><input type="checkbox" name="movie" value="arrival"> Arrival (2016)</label></p>
-      <p><label><input type="checkbox" name="movie" value="dark-knight"> The Dark Knight (2008)</label></p>
-      <p><label><input type="checkbox" name="movie" value="dune"> Dune (2021)</label></p>
-      <p><label><input type="checkbox" name="movie" value="gone-girl"> Gone Girl (2014)</label></p>
-      <p><label><input type="checkbox" name="movie" value="inglourious-basterds"> Inglourious Basterds (2009)</label></p>
-      <p><label><input type="checkbox" name="movie" value="interstellar"> Interstellar (2014)</label></p>
-      <p><label><input type="checkbox" name="movie" value="oppenheimer"> Oppenheimer (2023)</label></p>
-      <p><label><input type="checkbox" name="movie" value="pulp-fiction"> Pulp Fiction (1994)</label></p>
-      <p><label><input type="checkbox" name="movie" value="shawshank-redemption"> The Shawshank Redemption (1994)</label></p>
-    </fieldset>
-    <p><button type="submit">Save my watch list</button></p>
-  </form>
-</section>
+    <h2>Make your watch list</h2>
+    <form action="index.html#watchlist" method="get">
+      <fieldset>
+        <legend>Select the movies you want to watch</legend>
+        <p><label><input type="checkbox" name="movie" value="arrival"> Arrival (2016)</label></p>
+        <p><label><input type="checkbox" name="movie" value="dark-knight"> The Dark Knight (2008)</label></p>
+        <p><label><input type="checkbox" name="movie" value="dune"> Dune (2021)</label></p>
+        <p><label><input type="checkbox" name="movie" value="gone-girl"> Gone Girl (2014)</label></p>
+        <p><label><input type="checkbox" name="movie" value="inglourious-basterds"> Inglourious Basterds (2009)</label></p>
+        <p><label><input type="checkbox" name="movie" value="interstellar"> Interstellar (2014)</label></p>
+        <p><label><input type="checkbox" name="movie" value="oppenheimer"> Oppenheimer (2023)</label></p>
+        <p><label><input type="checkbox" name="movie" value="pulp-fiction"> Pulp Fiction (1994)</label></p>
+        <p><label><input type="checkbox" name="movie" value="shawshank-redemption"> The Shawshank Redemption (1994)</label></p>
+      </fieldset>
+      <p><button type="submit">Save my watch list</button></p>
+    </form>
+  </section>
 </main>
+
 <footer>
   <hr>
-  <table width="100%" cellpadding="20">
-  <tbody>
-    <tr>
-      <td width="33%" align="left" valign="top">
-        <p><a href="contact.html">Recommend a movie</a></p>
-        <p><a href="contact.html">Ask for a physical copy</a></p>
-      </td>
-      <td width="34%" align="center" valign="top">
-        <p><a href="about.html">About</a></p>
-      </td>
-      <td width="33%" align="right" valign="top">
-        <p><a href="contact.html">Contact</a></p>
-      </td>
-    </tr>
-  </tbody>
-</table>
+  <div class="footer-links">
+    <div class="footer-left">
+      <a href="contact.html">Recommend a movie</a>
+      <a href="contact.html">Ask for a physical copy</a>
+    </div>
+    <a class="footer-about" href="about.html">About</a>
+    <a class="footer-contact" href="contact.html">Contact</a>
+  </div>
   <hr>
   <p><small>&copy; 2026 Cinematic Encyclopedia</small></p>
 </footer>
-
 
 </body>
 </html>
