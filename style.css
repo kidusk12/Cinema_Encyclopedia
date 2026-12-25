@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&display=swap");
 @font-face {
   font-family: "Dune Rise";
   src: url("fonts/dune-rise.ttf") format("truetype");
@@ -14,7 +14,7 @@
   --accent: #e2b84a;
   --accent-hover: #f5d27a;
   --line: #2a2f3a;
-  --font-title: "Space Grotesk", "Segoe UI", Arial, sans-serif;
+  --font-title: "Cinzel Decorative", Georgia, serif;
   --font-body: "Dune Rise", "Segoe UI", Roboto, Arial, sans-serif;
 }
 

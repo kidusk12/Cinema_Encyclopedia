@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="About the Cinematic Encyclopedia: the project, data sources and image credits.">
+<meta name="description" content="About the Cinematic Encyclopedia: the project, data sources, credits and how it is built.">
 <title>About | Cinematic Encyclopedia</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
   <nav aria-label="Main navigation">
     <p>
-      <a href="index.html">Home</a> 
-      <a href="movies.html">Movies</a> 
-      <a href="directors.html">Directors</a> 
-      <a href="genres.html">Genres</a> 
+      <a href="index.html">Home</a>
+      <a href="movies.html">Movies</a>
+      <a href="directors.html">Directors</a>
+      <a href="genres.html">Genres</a>
       <a href="about.html">About</a>
     </p>
   </nav>
@@ -26,8 +27,8 @@
 
   <section id="project">
     <h2>The project</h2>
-    <p>Cinematic Encyclopedia is a small movie encyclopedia inspired by IMDb, Letterboxd and The Movie Database. It is a student project built by hand in plain HTML.</p>
-    <p>It currently contains 9 films and 5 directors. Each film has its own page with key facts, a spoiler-free synopsis, main cast, awards, production facts and related films.</p>
+    <p>Cinematic Encyclopedia is a small movie encyclopedia inspired by IMDb, Letterboxd and The Movie Database. It is a student project built by hand with HTML and CSS.</p>
+    <p>It contains 9 films with their own pages, 5 directors, and a genre guide. Each film page has key facts, a spoiler-free synopsis, main cast, awards, production facts and related films.</p>
   </section>
 
   <section id="data">
@@ -38,8 +39,16 @@
 
   <section id="images">
     <h2>Image credits</h2>
-    <p>Movie posters and the banner image are shown for illustration in this non-commercial student project. Each poster belongs to its respective studio and rights holders. No claim of ownership is made.</p>
+    <p>Movie posters, director photos and the banner image are shown for illustration in this non-commercial student project. Each image belongs to its respective owner and rights holder. No claim of ownership is made.</p>
     <p>If you are a rights holder and would like an image removed, please use the <a href="contact.html">contact page</a>.</p>
+  </section>
+
+  <section id="fonts">
+    <h2>Fonts</h2>
+    <ul>
+      <li>Headings: Cinzel Decorative, from Google Fonts, under the SIL Open Font License.</li>
+      <li>Body text: Dune Rise by Fontswan, under the SIL Open Font License.</li>
+    </ul>
   </section>
 
   <section id="media">
@@ -47,26 +56,28 @@
     <p>Trailers are not embedded. The "Watch the trailer" link on each film page opens a YouTube search for the official trailer.</p>
   </section>
 
+  <section id="technical">
+    <h2>How it is built</h2>
+    <ul>
+      <li>HTML5 for structure and one shared stylesheet, <code>style.css</code>, for all pages.</li>
+      <li>Colors are stored as CSS variables in <code>:root</code>.</li>
+      <li>A sticky Flexbox menu, and a Grid of cards on the home page.</li>
+      <li>Mobile-first media queries, so the site works on phones, tablets and desktops.</li>
+      <li>No JavaScript and no frameworks.</li>
+    </ul>
+  </section>
 </main>
 
 <footer>
   <hr>
-  <table width="100%" cellpadding="20">
-    <tbody>
-      <tr>
-        <td width="33%" align="left" valign="top">
-          <p><a href="contact.html">Recommend a movie</a></p>
-          <p><a href="contact.html">Ask for a physical copy</a></p>
-        </td>
-        <td width="34%" align="center" valign="top">
-          <p><a href="about.html">About</a></p>
-        </td>
-        <td width="33%" align="right" valign="top">
-          <p><a href="contact.html">Contact</a></p>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+  <div class="footer-links">
+    <div class="footer-left">
+      <a href="contact.html">Recommend a movie</a>
+      <a href="contact.html">Ask for a physical copy</a>
+    </div>
+    <a class="footer-about" href="about.html">About</a>
+    <a class="footer-contact" href="contact.html">Contact</a>
+  </div>
   <hr>
   <p><small>&copy; 2026 Cinematic Encyclopedia</small></p>
 </footer>
